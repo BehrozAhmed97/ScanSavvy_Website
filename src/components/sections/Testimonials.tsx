@@ -43,12 +43,12 @@ export function Testimonials() {
   return (
     <section className="section-py bg-gray-50" aria-labelledby="testimonials-heading">
       <div className="container-brand">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 id="testimonials-heading" className="text-display-md font-bold text-dark mb-4">
-            Trusted by Food Businesses Across Pakistan
+        <div className="mb-10 grid gap-4 border-b border-gray-200 pb-7 md:grid-cols-[1.1fr_.9fr] md:items-end md:gap-10">
+          <h2 id="testimonials-heading" className="max-w-[17ch] text-display-md font-semibold text-dark">
+            Built with the people behind the counter
           </h2>
-          <p className="text-body-lg text-gray-600">
-            Real results from venues that made the switch from printed menus.
+          <p className="max-w-xl text-body-lg text-gray-600 md:justify-self-end">
+            Hear how food businesses are making menu updates simpler for their teams and guests.
           </p>
         </div>
 

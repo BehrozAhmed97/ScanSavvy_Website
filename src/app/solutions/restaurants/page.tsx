@@ -86,7 +86,7 @@ export default function RestaurantsPage() {
             {/* Visual */}
             <div className="relative animate-scale-in" aria-hidden="true">
               <div className="bg-white rounded-brand-xl border border-gray-200 shadow-brand-lg p-2 max-w-md mx-auto">
-                <div className="rounded-brand-lg bg-gray-900 aspect-[9/19.5] relative overflow-hidden">
+                <div className="rounded-brand-lg bg-gray-900 aspect-[9/16] max-h-[560px] relative overflow-hidden">
                   <div className="absolute inset-0 flex items-center justify-center text-white">
                     <div className="text-center p-8">
                       <div className="w-24 h-24 mx-auto mb-4 rounded-xl bg-brand-teal/20 flex items-center justify-center">

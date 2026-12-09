@@ -20,21 +20,21 @@ type ButtonProps = ButtonOwnProps & Omit<ButtonHTMLAttributes<HTMLButtonElement>
 
 export const Button = forwardRef<any, ButtonProps>(
   ({ className, variant = 'primary', size = 'md', loading, fullWidth, asChild, disabled, children, ...props }, ref) => {
-    const baseStyles = 'inline-flex items-center justify-center font-display font-medium transition-all duration-brand rounded-brand focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-teal focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed'
+    const baseStyles = 'inline-flex items-center justify-center font-display font-semibold tracking-[-0.01em] transition-all duration-brand rounded-full focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-teal focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed' 
 
     const variants: Record<ButtonVariant, string> = {
-      primary: 'bg-brand-teal text-white hover:bg-brand-teal-dark active:bg-brand-teal-dark shadow-brand hover:shadow-brand-lg',
-      secondary: 'bg-dark text-white hover:bg-gray-800 active:bg-gray-900',
-      outline: 'border-2 border-brand-teal text-brand-teal hover:bg-brand-teal/5 active:bg-brand-teal/10',
-      ghost: 'text-dark hover:bg-gray-100 active:bg-gray-200',
-      coral: 'bg-brand-coral text-white hover:bg-brand-coral-dark active:bg-brand-coral-dark shadow-coral',
+      primary: 'bg-brand-teal !text-white hover:bg-brand-teal-dark active:bg-brand-teal-dark shadow-brand hover:shadow-brand-lg',
+      secondary: 'bg-dark !text-white hover:bg-gray-800 active:bg-gray-900',
+      outline: 'border border-gray-300 bg-white/70 !text-dark hover:border-brand-teal/45 hover:bg-white active:bg-gray-50',
+      ghost: '!text-dark hover:bg-gray-100 active:bg-gray-200',
+      coral: 'bg-brand-coral !text-white hover:bg-brand-coral-dark active:bg-brand-coral-dark shadow-coral',
     }
 
     const sizes: Record<ButtonSize, string> = {
       sm: 'px-4 py-2 text-body-sm gap-1.5',
-      md: 'px-6 py-3 text-body gap-2',
-      lg: 'px-8 py-4 text-body-lg gap-2',
-      xl: 'px-10 py-5 text-heading-sm gap-2.5',
+      md: 'px-6 py-3 text-body-sm gap-2',
+      lg: 'px-7 py-3.5 text-body gap-2',
+      xl: 'px-8 py-4 text-body gap-2.5',
     }
 
     const mergedClassName = cn(baseStyles, variants[variant], sizes[size], fullWidth && 'w-full', className)

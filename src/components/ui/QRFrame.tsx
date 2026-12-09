@@ -1,5 +1,6 @@
 'use client'
 
+import { BrandMark } from '@/components/ui/BrandMark'
 import { cn } from '@/lib/utils'
 
 interface QRFrameProps {
@@ -42,7 +43,7 @@ export function QRFrame({ src, alt = 'ScanSavvy QR Code', size = 'md', className
             {logoSrc ? (
               <img src={logoSrc} alt="" className="w-full h-full object-contain" />
             ) : (
-              <LogoMark className="w-full h-full text-brand-teal" />
+              <BrandMark className="w-full h-full" />
             )}
           </div>
         </div>
@@ -53,40 +54,6 @@ export function QRFrame({ src, alt = 'ScanSavvy QR Code', size = 'md', className
   )
 }
 
-function LogoMark({ className }: { className?: string }) {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 64 64"
-      className={cn('text-brand-teal', className)}
-      fill="none"
-      aria-hidden="true"
-    >
-      {/* QR Finder Patterns */}
-      <rect x="6" y="6" width="18" height="18" fill="currentColor" />
-      <rect x="8" y="8" width="14" height="14" fill="white" />
-      <rect x="10" y="10" width="10" height="10" fill="currentColor" />
-      <rect x="12" y="12" width="6" height="6" fill="white" />
-
-      <rect x="40" y="6" width="18" height="18" fill="currentColor" />
-      <rect x="42" y="8" width="14" height="14" fill="white" />
-      <rect x="44" y="10" width="10" height="10" fill="currentColor" />
-      <rect x="46" y="12" width="6" height="6" fill="white" />
-
-      <rect x="6" y="40" width="18" height="18" fill="currentColor" />
-      <rect x="8" y="42" width="14" height="14" fill="white" />
-      <rect x="10" y="44" width="10" height="10" fill="currentColor" />
-      <rect x="12" y="46" width="6" height="6" fill="white" />
-
-      {/* Smartphone */}
-      <rect x="38" y="6" width="20" height="32" rx="3" fill="white" />
-      <rect x="40" y="10" width="16" height="24" rx="2" fill="currentColor" />
-      <rect x="44" y="14" width="8" height="2" rx="1" fill="white" />
-      <rect x="44" y="20" width="8" height="2" rx="1" fill="white" />
-      <rect x="44" y="26" width="8" height="2" rx="1" fill="white" />
-    </svg>
-  )
-}
 
 interface QRCodePlaceholderProps {
   size?: 'sm' | 'md' | 'lg' | 'xl'
@@ -109,7 +76,7 @@ export function QRCodePlaceholder({ size = 'md', className }: QRCodePlaceholderP
         <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMCAwIDIwIDIwIj48cmVjdCB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIGZpbGw9IiNGM0Y0RjYiLz48cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjMUYyOTM3Ii8+PHJlY3QgeD0iMTYiIHk9IjAiIHdpZHRoPSI0IiBoZWlnaHQ9IjQiIGZpbGw9IiMxRjI5MzciLz48cmVjdCB4PSIwIiB5PSIxNiIgd2lkdGg9IjQiIGhlaWdodD0iNCIgZmlsbD0iIzFGMjEzNyIvPjwvc3ZnPg==')] opacity-30" />
         {/* Center logo */}
         <div className="absolute inset-0 flex items-center justify-center">
-          <LogoMark className="w-1/3 h-1/3 max-w-[60px] max-h-[60px]" />
+          <BrandMark className="w-1/3 h-1/3 max-w-[60px] max-h-[60px]" />
         </div>
       </div>
       <div className="absolute bottom-2 right-2 w-2 h-2 rounded-full bg-brand-coral" aria-hidden="true" />

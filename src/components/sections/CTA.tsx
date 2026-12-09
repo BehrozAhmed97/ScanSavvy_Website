@@ -1,59 +1,39 @@
-'use client'
-
+import Link from 'next/link'
 import { Button } from '@/components/ui/Button'
-import { cn } from '@/lib/utils'
-import { ArrowRight, Smartphone, QrCode, Shield, Zap } from 'lucide-react'
+import { ArrowRight, MessageCircle } from 'lucide-react'
 
 export function CTA() {
-  const benefits = [
-    { icon: Smartphone, label: 'Mobile-First' },
-    { icon: QrCode, label: 'Branded QR' },
-    { icon: Shield, label: 'Zero Commission' },
-    { icon: Zap, label: 'Instant Updates' },
-  ]
-
   return (
-    <section className="section-py relative overflow-hidden" aria-labelledby="cta-heading">
-      {/* Background */}
-      <div className="absolute inset-0 -z-10 bg-gradient-to-br from-brand-teal via-brand-teal-dark to-brand-teal" aria-hidden="true">
-        <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgdmlld0JveD0iMCAwIDYwIDYwIj48cGF0aCBkPSJNMzAgMGgzMHYzMEgzMFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIG9wYWNpdHk9Ii4wMyIgc3Ryb2tlLXdpZHRoPSIuNSIvPjwvc3ZnPg==')]" />
-      </div>
+    <section className="section-py" aria-labelledby="cta-heading">
+      <div className="container-brand">
+        <div className="relative isolate grid overflow-hidden rounded-[2rem] bg-[#173a30] px-7 py-10 text-white sm:px-10 sm:py-12 lg:grid-cols-[1fr_auto] lg:items-center lg:gap-12 lg:px-16 lg:py-16">
+          <div className="absolute inset-0 -z-10 opacity-25" aria-hidden="true" style={{ backgroundImage: 'radial-gradient(circle at 1px 1px, rgba(255,255,255,.24) 1px, transparent 0)', backgroundSize: '20px 20px' }} />
+          <div className="absolute -right-20 -top-28 -z-10 h-80 w-80 rounded-full bg-brand-teal/35 blur-3xl" aria-hidden="true" />
+          <div className="absolute -bottom-32 left-[35%] -z-10 h-72 w-72 rounded-full bg-brand-coral/20 blur-3xl" aria-hidden="true" />
 
-      <div className="container-brand relative">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 id="cta-heading" className="text-display-md lg:text-display-lg font-bold text-white mb-6">
-            Ready for a Menu That Works as Hard as You Do?
-          </h2>
-          <p className="text-body-lg lg:text-xl text-brand-teal-100 mb-10 max-w-2xl mx-auto">
-            Join 100+ venues across Pakistan that ditched printed menus. Setup in 48 hours. No commission. Local support.
-          </p>
-
-          {/* Benefits */}
-          <div className="flex flex-wrap items-center justify-center gap-6 mb-10" role="list" aria-label="Key benefits">
-            {benefits.map((benefit) => (
-              <span key={benefit.label} className="flex items-center gap-2 px-4 py-2 bg-white/10 backdrop-blur-sm rounded-full border border-white/20 text-white">
-                <benefit.icon className="w-5 h-5" aria-hidden="true" />
-                {benefit.label}
-              </span>
-            ))}
+          <div className="max-w-3xl">
+            <p className="mb-3 text-body-sm font-semibold text-[#9dd3b6]">Good service starts before the first bite</p>
+            <h2 id="cta-heading" className="max-w-[18ch] text-display-md font-semibold text-white sm:text-display-lg">
+              Let’s make your menu easier to run.
+            </h2>
+            <p className="mt-4 max-w-xl text-body-lg text-white/70">
+              Tell us about your venue. We’ll show you a simple setup that fits the way your team works.
+            </p>
           </div>
 
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button size="xl" variant="secondary" className="bg-white text-brand-teal hover:bg-gray-100" asChild>
-              <a href="/contact">Book a Free Demo <ArrowRight className="w-5 h-5" aria-hidden="true" /></a>
+          <div className="mt-8 flex flex-col gap-3 sm:flex-row lg:mt-0 lg:flex-col">
+            <Button size="lg" variant="secondary" className="bg-white !text-[#173a30] hover:bg-gray-100" asChild>
+              <Link href="/contact">Book a free demo <ArrowRight className="h-5 w-5" aria-hidden="true" /></Link>
             </Button>
-            <Button size="xl" variant="ghost" className="text-white border-white/30 hover:bg-white/10" asChild>
-              <a href="https://wa.me/923000000000?text=Hi%20ScanSavvy%2C%20I%27d%20like%20a%20demo" target="_blank" rel="noopener noreferrer">
-                WhatsApp Us
-              </a>
-            </Button>
+            <a
+              href="https://wa.me/923000000000?text=Hi%20ScanSavvy%2C%20I%27d%20like%20a%20demo"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 px-6 py-3.5 text-body-sm font-semibold text-white transition-colors hover:border-white/50 hover:bg-white/5"
+            >
+              <MessageCircle className="h-4 w-4" aria-hidden="true" /> WhatsApp us
+            </a>
           </div>
-
-          {/* Trust Note */}
-          <p className="mt-8 text-body-sm text-brand-teal-200">
-            No credit card required · 14-day money-back guarantee · Cancel anytime
-          </p>
         </div>
       </div>
     </section>

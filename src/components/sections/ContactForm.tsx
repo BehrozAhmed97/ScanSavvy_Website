@@ -16,6 +16,7 @@ interface FormData {
   whatsapp: string
   email: string
   message: string
+  website: string
 }
 
 const initialFormData: FormData = {
@@ -27,6 +28,7 @@ const initialFormData: FormData = {
   whatsapp: '',
   email: '',
   message: '',
+  website: '',
 }
 
 export function ContactForm() {
@@ -104,11 +106,6 @@ export function ContactForm() {
       hasErrors = true
     }
 
-    if (formData.painPoints.length === 0) {
-      newErrors.painPoints = 'Select at least one pain point'
-      hasErrors = true
-    }
-
     if (hasErrors) {
       setErrors(newErrors)
       return
@@ -118,34 +115,22 @@ export function ContactForm() {
     setErrorMessage('')
 
     try {
-      // Submit to Formspree
-      const formSpreeEndpoint = 'https://formspree.io/f/your-form-id' // Replace with actual Formspree endpoint
-
-      const formPayload = {
-        ...formData,
-        painPoints: formData.painPoints.join(', '),
-        _subject: `New Lead: ${formData.venueName} (${formData.venueType})`,
-        _next: '/contact?success=true',
-      }
-
-      const response = await fetch(formSpreeEndpoint, {
+      const response = await fetch('/api/contact', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json',
-        },
-        body: JSON.stringify(formPayload),
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
       })
+      const result = await response.json().catch(() => ({})) as { error?: string }
 
-      if (response.ok) {
-        setSubmitStatus('success')
-        setFormData(initialFormData)
-      } else {
-        throw new Error('Submission failed')
+      if (!response.ok) {
+        throw new Error(result.error || 'We couldn’t send your request. Please try again.')
       }
-    } catch {
+
+      setSubmitStatus('success')
+      setFormData(initialFormData)
+    } catch (error) {
       setSubmitStatus('error')
-      setErrorMessage('Something went wrong. Please try again or WhatsApp us directly.')
+      setErrorMessage(error instanceof Error ? error.message : 'Something went wrong. Please try WhatsApp or try again shortly.')
     }
   }
 
@@ -157,7 +142,7 @@ export function ContactForm() {
         </div>
         <h3 className="text-display-sm font-bold text-dark mb-3">Thanks for Reaching Out!</h3>
         <p className="text-body-lg text-gray-600 mb-6 max-w-md mx-auto">
-          We&apos;ve received your details and will contact you on WhatsApp within 2 hours to schedule your free menu audit.
+          Your request has been sent to the ScanSavvy team. We&apos;ll follow up using the contact details you provided.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Button variant="primary" asChild>
@@ -173,6 +158,19 @@ export function ContactForm() {
 
   return (
     <form onSubmit={handleSubmit} className="space-y-6" noValidate>
+      <div className="absolute left-[-10000px] top-auto h-px w-px overflow-hidden" aria-hidden="true">
+        <label htmlFor="contact-website">Leave this field empty</label>
+        <input
+          id="contact-website"
+          name="website"
+          type="text"
+          value={formData.website}
+          onChange={(event) => handleChange('website', event.target.value)}
+          tabIndex={-1}
+          autoComplete="off"
+        />
+      </div>
+
       {/* Venue Info */}
       <fieldset className="space-y-6">
         <legend className="font-display font-semibold text-heading-md text-dark">Venue Details</legend>

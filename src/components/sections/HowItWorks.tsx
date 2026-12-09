@@ -59,12 +59,12 @@ export function HowItWorks() {
   return (
     <section className="section-py" aria-labelledby="how-heading">
       <div className="container-brand">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 id="how-heading" className="text-display-md font-bold text-dark mb-4">
-            From Print to Digital in 4 Steps
+        <div className="mb-10 grid gap-4 border-b border-gray-200 pb-7 md:grid-cols-[1.1fr_.9fr] md:items-end md:gap-10">
+          <h2 id="how-heading" className="max-w-[17ch] text-display-md font-semibold text-dark">
+            From first scan to live menu in days
           </h2>
-          <p className="text-body-lg text-gray-600">
-            We handle the heavy lifting. You get a menu that works as hard as your kitchen.
+          <p className="max-w-xl text-body-lg text-gray-600 md:justify-self-end">
+            We set up the menu, brand the QR codes, and get your team comfortable with simple updates.
           </p>
         </div>
 

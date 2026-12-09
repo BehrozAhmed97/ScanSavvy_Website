@@ -81,12 +81,12 @@ export function VerticalSolutions() {
   return (
     <section className="section-py" aria-labelledby="verticals-heading">
       <div className="container-brand">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 id="verticals-heading" className="text-display-md font-bold text-dark mb-4">
-            Built for Your Type of Food Business
+        <div className="mb-10 grid gap-4 border-b border-gray-200 pb-7 md:grid-cols-[1.1fr_.9fr] md:items-end md:gap-10">
+          <h2 id="verticals-heading" className="max-w-[17ch] text-display-md font-semibold text-dark">
+            A menu that fits the way you serve
           </h2>
-          <p className="text-body-lg text-gray-600">
-            From a single food truck to a multi-branch restaurant group. Each vertical gets features that actually matter.
+          <p className="max-w-xl text-body-lg text-gray-600 md:justify-self-end">
+            From a neighbourhood cafe to a busy food court, keep service moving with tools made for your kind of venue.
           </p>
         </div>
 

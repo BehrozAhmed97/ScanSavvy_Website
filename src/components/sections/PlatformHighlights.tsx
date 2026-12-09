@@ -74,12 +74,12 @@ export function PlatformHighlights() {
   return (
     <section className="section-py bg-gray-50" aria-labelledby="platform-heading">
       <div className="container-brand">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 id="platform-heading" className="text-display-md font-bold text-dark mb-4">
-            Platform Capabilities
+        <div className="mb-10 grid gap-4 border-b border-gray-200 pb-7 md:grid-cols-[1.1fr_.9fr] md:items-end md:gap-10">
+          <h2 id="platform-heading" className="max-w-[16ch] text-display-md font-semibold text-dark">
+            Everything your menu needs. Nothing it doesn’t.
           </h2>
-          <p className="text-body-lg text-gray-600">
-            Four pillars that power your digital menu. Each built for the realities of Pakistan&apos;s food industry.
+          <p className="max-w-xl text-body-lg text-gray-600 md:justify-self-end">
+            Build your menu, keep every QR code on-brand, and see what guests are exploring.
           </p>
         </div>
 

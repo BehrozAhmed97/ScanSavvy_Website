@@ -53,12 +53,12 @@ export function ProblemSolution() {
   return (
     <section className="section-py bg-gray-50" aria-labelledby="problems-heading">
       <div className="container-brand">
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 id="problems-heading" className="text-display-md font-bold text-dark mb-4">
-            The Problem with Printed Menus — & How We Fix It
+        <div className="mb-10 grid gap-4 border-b border-gray-200 pb-7 md:grid-cols-[1.1fr_.9fr] md:items-end md:gap-10">
+          <h2 id="problems-heading" className="max-w-[18ch] text-display-md font-semibold text-dark">
+            The menu problems slowing service down
           </h2>
-          <p className="text-body-lg text-gray-600">
-            We talked to 50+ food business owners across Pakistan. These are the pains we heard — and the exact solutions we built.
+          <p className="max-w-xl text-body-lg text-gray-600 md:justify-self-end">
+            From outdated prices to sold-out surprises, replace daily friction with a menu your team can update in seconds.
           </p>
         </div>
 
