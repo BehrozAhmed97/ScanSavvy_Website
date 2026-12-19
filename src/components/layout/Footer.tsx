@@ -44,7 +44,7 @@ export function Footer() {
               <Mail className="h-4 w-4 text-[#f28b68]" aria-hidden="true" /> scansavvyteam@gmail.com
             </a>
             <a
-              href="https://wa.me/923000000000?text=Hi%20ScanSavvy%2C%20I%27d%20like%20to%20book%20a%20demo"
+              href="https://wa.me/923288953177?text=Hi%20ScanSavvy%2C%20I%27d%20like%20to%20book%20a%20demo"
               target="_blank"
               rel="noopener noreferrer"
               className="flex w-fit items-center gap-2 rounded-full border border-white/20 px-4 py-2.5 text-body-sm font-medium text-white transition-colors hover:border-white/45 hover:bg-white/5"

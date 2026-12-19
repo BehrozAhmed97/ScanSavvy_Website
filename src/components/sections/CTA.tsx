@@ -26,7 +26,7 @@ export function CTA() {
               <Link href="/contact">Book a free demo <ArrowRight className="h-5 w-5" aria-hidden="true" /></Link>
             </Button>
             <a
-              href="https://wa.me/923000000000?text=Hi%20ScanSavvy%2C%20I%27d%20like%20a%20demo"
+              href="https://wa.me/923288953177?text=Hi%20ScanSavvy%2C%20I%27d%20like%20a%20demo"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 px-6 py-3.5 text-body-sm font-semibold text-white transition-colors hover:border-white/50 hover:bg-white/5"

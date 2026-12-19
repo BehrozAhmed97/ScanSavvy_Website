@@ -81,7 +81,7 @@ export default function ContactPage() {
                 <h4 className="font-display font-semibold text-heading-sm text-dark mb-2">WhatsApp</h4>
                 <p className="text-body text-gray-600 mb-4">Quickest response — business hours</p>
                 <a
-                  href="https://wa.me/923000000000?text=Hi%20ScanSavvy%2C%20I%27d%20like%20to%20book%20a%20demo"
+                  href="https://wa.me/923288953177?text=Hi%20ScanSavvy%2C%20I%27d%20like%20to%20book%20a%20demo"
                   className="flex items-center justify-center gap-2 font-display font-medium text-body-sm text-brand-teal hover:text-brand-teal-dark transition-colors"
                   target="_blank"
                   rel="noopener noreferrer"
@@ -95,10 +95,10 @@ export default function ContactPage() {
                 <h4 className="font-display font-semibold text-heading-sm text-dark mb-2">Call Us</h4>
                 <p className="text-body text-gray-600 mb-4">Karachi office — 10 AM to 6 PM PKT</p>
                 <a
-                  href="tel:+923000000000"
+                  href="tel:+923288953177"
                   className="flex items-center justify-center gap-2 font-display font-medium text-body-sm text-brand-teal hover:text-brand-teal-dark transition-colors"
                 >
-                  +92 300 000 0000
+                  +92 328 8953177
                 </a>
               </div>
               <div className="text-center p-8 rounded-brand-xl border border-gray-200 bg-white hover:shadow-brand transition-all duration-brand group">

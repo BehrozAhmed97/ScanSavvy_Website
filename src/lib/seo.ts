@@ -14,13 +14,13 @@ export const siteConfig = {
     addressRegion: 'Sindh',
     addressCountry: 'PK',
   },
-  phone: '+92-300-0000000',
+  phone: '+92-328-8953177',
   email: 'scansavvyteam@gmail.com',
   sameAs: [
     'https://www.linkedin.com/company/scansavvy',
     'https://twitter.com/scansavvy',
     'https://www.instagram.com/scansavvy',
-    'https://wa.me/923000000000',
+    'https://wa.me/923288953177',
   ],
 }
 

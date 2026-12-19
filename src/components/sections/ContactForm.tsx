@@ -146,7 +146,7 @@ export function ContactForm() {
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
           <Button variant="primary" asChild>
-            <a href="https://wa.me/923000000000?text=Hi%20ScanSavvy%2C%20I%20just%20submitted%20the%20form%20and%20would%20like%20to%20chat">Continue on WhatsApp</a>
+            <a href="https://wa.me/923288953177?text=Hi%20ScanSavvy%2C%20I%20just%20submitted%20the%20form%20and%20would%20like%20to%20chat">Continue on WhatsApp</a>
           </Button>
           <Button variant="outline" onClick={() => setSubmitStatus('idle')}>
             Submit Another Inquiry
@@ -320,7 +320,7 @@ export function ContactForm() {
         </Button>
 
         <p className="mt-4 text-center text-body-sm text-gray-500">
-          Or <a href="https://wa.me/923000000000?text=Hi%20ScanSavvy%2C%20I%27d%20like%20a%20demo" className="font-medium text-brand-teal hover:underline" target="_blank" rel="noopener noreferrer">WhatsApp us directly</a> · <a href="https://calendly.com/scansavvy/discovery-call" className="font-medium text-brand-teal hover:underline" target="_blank" rel="noopener noreferrer">Book a 15-min slot</a>
+          Or <a href="https://wa.me/923288953177?text=Hi%20ScanSavvy%2C%20I%27d%20like%20a%20demo" className="font-medium text-brand-teal hover:underline" target="_blank" rel="noopener noreferrer">WhatsApp us directly</a> · <a href="https://calendly.com/scansavvy/discovery-call" className="font-medium text-brand-teal hover:underline" target="_blank" rel="noopener noreferrer">Book a 15-min slot</a>
         </p>
       </div>
     </form>

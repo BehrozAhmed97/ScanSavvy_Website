@@ -105,7 +105,7 @@ export default function PrivacyPage() {
               <p className="text-body text-gray-600 mb-2">
                 Karachi, Pakistan<br />
                 Email: scansavvyteam@gmail.com<br />
-                WhatsApp: +92 300 000 0000
+                WhatsApp: +92 328 8953177
               </p>
             </div>
           </article>
