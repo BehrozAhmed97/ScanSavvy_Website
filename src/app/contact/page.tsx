@@ -93,7 +93,7 @@ export default function ContactPage() {
               <div className="text-center p-8 rounded-brand-xl border border-gray-200 bg-white hover:shadow-brand transition-all duration-brand group">
                 <Smartphone className="w-10 h-10 text-brand-teal mx-auto mb-4" aria-hidden="true" />
                 <h4 className="font-display font-semibold text-heading-sm text-dark mb-2">Call Us</h4>
-                <p className="text-body text-gray-600 mb-4">Lahore office — 10 AM to 6 PM PKT</p>
+                <p className="text-body text-gray-600 mb-4">Karachi office — 10 AM to 6 PM PKT</p>
                 <a
                   href="tel:+923000000000"
                   className="flex items-center justify-center gap-2 font-display font-medium text-body-sm text-brand-teal hover:text-brand-teal-dark transition-colors"
@@ -106,10 +106,10 @@ export default function ContactPage() {
                 <h4 className="font-display font-semibold text-heading-sm text-dark mb-2">Email</h4>
                 <p className="text-body text-gray-600 mb-4">Proposals & partnership inquiries</p>
                 <a
-                  href="mailto:hello@scansavvy.pk"
+                  href="mailto:scansavvyteam@gmail.com"
                   className="flex items-center justify-center gap-2 font-display font-medium text-body-sm text-brand-teal hover:text-brand-teal-dark transition-colors"
                 >
-                  hello@scansavvy.pk
+                  scansavvyteam@gmail.com
                 </a>
               </div>
             </div>

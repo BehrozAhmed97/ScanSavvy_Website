@@ -10,12 +10,12 @@ export const siteConfig = {
   businessType: 'SoftwareCompany',
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'Lahore',
-    addressRegion: 'Punjab',
+    addressLocality: 'Karachi',
+    addressRegion: 'Sindh',
     addressCountry: 'PK',
   },
   phone: '+92-300-0000000',
-  email: 'hello@scansavvy.pk',
+  email: 'scansavvyteam@gmail.com',
   sameAs: [
     'https://www.linkedin.com/company/scansavvy',
     'https://twitter.com/scansavvy',

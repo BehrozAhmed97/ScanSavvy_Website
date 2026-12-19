@@ -103,8 +103,8 @@ export default function PrivacyPage() {
             <div className="bg-gray-50 rounded-brand-xl p-6 mt-8">
               <p className="font-medium text-dark mb-2"><strong>ScanSavvy</strong></p>
               <p className="text-body text-gray-600 mb-2">
-                Lahore, Pakistan<br />
-                Email: hello@scansavvy.pk<br />
+                Karachi, Pakistan<br />
+                Email: scansavvyteam@gmail.com<br />
                 WhatsApp: +92 300 000 0000
               </p>
             </div>

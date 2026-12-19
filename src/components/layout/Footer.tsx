@@ -23,7 +23,7 @@ export function Footer() {
               Digital menus that make every guest experience feel like your brand.
             </p>
             <div className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-body-sm text-white/55">
-              <span className="inline-flex items-center gap-2"><MapPin className="h-4 w-4" aria-hidden="true" /> Lahore, Pakistan</span>
+              <span className="inline-flex items-center gap-2"><MapPin className="h-4 w-4" aria-hidden="true" /> Karachi, Pakistan</span>
               <span>Serving venues nationwide</span>
             </div>
           </div>
@@ -40,8 +40,8 @@ export function Footer() {
           <div>
             <h2 className="mb-4 font-display text-sm font-semibold text-white">Talk to our team</h2>
             <p className="mb-5 max-w-xs text-body-sm text-white/65">Tell us about your venue. We’ll help you find the right setup.</p>
-            <a href="mailto:hello@scansavvy.pk" className="mb-3 inline-flex items-center gap-2 text-body-sm text-white/85 transition-colors hover:text-white">
-              <Mail className="h-4 w-4 text-[#f28b68]" aria-hidden="true" /> hello@scansavvy.pk
+            <a href="mailto:scansavvyteam@gmail.com" className="mb-3 inline-flex items-center gap-2 text-body-sm text-white/85 transition-colors hover:text-white">
+              <Mail className="h-4 w-4 text-[#f28b68]" aria-hidden="true" /> scansavvyteam@gmail.com
             </a>
             <a
               href="https://wa.me/923000000000?text=Hi%20ScanSavvy%2C%20I%27d%20like%20to%20book%20a%20demo"
